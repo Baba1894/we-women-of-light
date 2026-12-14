@@ -21,11 +21,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:wwol-2027-opening@wewomenoflight.com
-DTSTAMP:20260924T000000Z
-DTSTART;TZID=America/Los_Angeles:20270109T090000
-DTEND;TZID=America/Los_Angeles:20270109T110000
-SUMMARY:We\, Women of Light — Opening Session
+UID:wwol-2027-apr-gateways@wewomenoflight.com
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=America/Los_Angeles:20270410T090000
+DTEND;TZID=America/Los_Angeles:20270410T103000
+RRULE:FREQ=WEEKLY;COUNT=12
+SUMMARY:We\, Women of Light — Gateway Session
 DESCRIPTION:Your Zoom link and preparation arrive in your welcome email from wewomenoflight@ianalahi.com. Questions: wewomenoflight@ianalahi.com
 LOCATION:Online (Zoom)
 END:VEVENT
